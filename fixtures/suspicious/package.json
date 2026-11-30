@@ -1,0 +1,7 @@
+{
+  "name": "suspicious-net-util",
+  "version": "0.1.0",
+  "scripts": {
+    "postinstall": "node ./check.js"
+  }
+}

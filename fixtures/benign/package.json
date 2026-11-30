@@ -1,0 +1,6 @@
+{
+  "name": "benign-helper",
+  "version": "1.2.0",
+  "description": "Clean utility library",
+  "main": "index.js"
+}
