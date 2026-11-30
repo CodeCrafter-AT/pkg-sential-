@@ -1,0 +1,38 @@
+[package]
+name = "pkg-sentinel"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.78"
+description = "Pre-install supply-chain security watchdog for npm and PyPI packages"
+license = "MIT"
+keywords = ["security", "supply-chain", "npm", "pypi", "cli"]
+categories = ["command-line-utilities", "development-tools"]
+
+[[bin]]
+name = "safe-install"
+path = "src/main.rs"
+
+[dependencies]
+anyhow = "1.0"
+base64 = "0.22"
+chrono = { version = "0.4", features = ["serde"] }
+clap = { version = "4.5", features = ["derive", "env"] }
+flate2 = "1.0"
+regex = "1.11"
+reqwest = { version = "0.12", default-features = false, features = ["json", "rustls-tls"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+sha1 = "0.10"
+sha2 = "0.10"
+tar = "0.4"
+tempfile = "3.14"
+thiserror = "2.0"
+tokio = { version = "1.43", features = ["full"] }
+toml = "0.8"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter", "fmt"] }
+uuid = { version = "1.11", features = ["v4", "serde"] }
+zip = { version = "2.2", default-features = false, features = ["deflate"] }
+
+[dev-dependencies]
+tokio = { version = "1.43", features = ["full", "test-util"] }
