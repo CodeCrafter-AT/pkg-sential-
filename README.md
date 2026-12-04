@@ -1,6 +1,6 @@
 # pkg-sentinel (`safe-install`)
 
-**Pre-install supply-chain security watchdog for npm and PyPI packages.**
+**Pre-install supply-chain security watchdog for npm and PyPI packages.
 
 [![Rust](https://img.shields.io/badge/Rust-1.78%2B-orange.svg)](https://www.rust-lang.org/)
 [![Ecosystems](https://img.shields.io/badge/Ecosystems-npm%20%7C%20PyPI-blue.svg)](#supported-ecosystems)
